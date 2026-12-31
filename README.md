@@ -1,16 +1,54 @@
-## Hi there 👋
+👋 Welcome to 233script
 
-<!--
-**233script/233script** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Full-Stack Developer | Web Developer | Software & AI Enthusiast
 
-Here are some ideas to get you started:
+I'm a self-taught developer passionate about building modern web applications, useful software, and AI-powered experiences.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I enjoy turning ideas into practical digital products and continuously improving my development skills.
+
+
+
+🚀 Featured Projects
+
+🛍️ NUNA Online Shop
+
+A full-stack e-commerce platform featuring product management, an admin dashboard, order management, and Paystack payment integration.
+
+🤖 My AI Assistant
+
+An AI assistant application designed with a clean, minimal interface and cross-platform support.
+
+💻 My Portfolio
+
+A personal portfolio showcasing my development projects and work.
+
+
+
+🛠️ Technologies & Tools
+
+- HTML, CSS, JavaScript
+- Node.js & Express.js
+- React Native & Expo
+- MongoDB & Supabase
+- Git & GitHub
+- REST APIs
+- Paystack & Cloudinary
+
+
+
+🎯 Current Focus
+
+- Building full-stack applications
+- Developing AI-powered software
+- Improving backend architecture and security
+- Creating useful digital products
+
+
+
+🌍 Connect With Me
+
+GitHub: [@233script](https://github.com/233script)
+
+
+
+**233script — Building ideas into digital experiences.**
