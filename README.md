@@ -14,7 +14,7 @@ I enjoy turning ideas into practical digital products and continuously improving
 
 A full-stack e-commerce platform featuring product management, an admin dashboard, order management, and Paystack payment integration.
 
-🤖 My AI Assistant
+🤖 My AI Assistant (Chale)
 
 An AI assistant application designed with a clean, minimal interface and cross-platform support.
 
